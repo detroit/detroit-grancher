@@ -1,5 +1,11 @@
 # Detroit Grancher Tool
 
+## Moved into Detroit
+
+This repository's code and history are now in the Detroit repository,
+under [`plugins/detroit-grancher`](https://github.com/detroit/detroit/tree/master/plugins/detroit-grancher). Its release tags there are named `detroit-grancher-VERSION`.
+This repository is archived.
+
 [Website](http://rubyworks.github.com/detroit-grancher) /
 [Report Issue](http://github.com/rubyworks/detroit-grancher/issues) /
 [Development](http://github.com/rubyworks/detroit-grancher)
